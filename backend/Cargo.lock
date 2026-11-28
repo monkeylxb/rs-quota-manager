@@ -201,7 +201,7 @@ dependencies = [
 
 [[package]]
 name = "quota-manager"
-version = "0.1.15"
+version = "0.1.16"
 dependencies = [
  "gateway-plugin-sdk",
  "serde",
